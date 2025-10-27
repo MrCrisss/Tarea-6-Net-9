@@ -1,0 +1,108 @@
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\bin\Debug\net9.0\appsettings.json
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\bin\Debug\net9.0\Tarean6 Cristopher.staticwebassets.runtime.json
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\bin\Debug\net9.0\Tarean6 Cristopher.staticwebassets.endpoints.json
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\bin\Debug\net9.0\Tarean6 Cristopher.exe
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\bin\Debug\net9.0\Tarean6 Cristopher.deps.json
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\bin\Debug\net9.0\Tarean6 Cristopher.runtimeconfig.json
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\bin\Debug\net9.0\Tarean6 Cristopher.dll
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\bin\Debug\net9.0\Tarean6 Cristopher.pdb
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\Tarean6 Cristopher.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\Tarean6 Cristopher.AssemblyInfoInputs.cache
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\Tarean6 Cristopher.AssemblyInfo.cs
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\Tarean6 Cristopher.csproj.CoreCompileInputs.cache
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\Tarean6 Cristopher.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\Tarean6 Cristopher.RazorAssemblyInfo.cache
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\Tarean6 Cristopher.RazorAssemblyInfo.cs
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\scopedcss\Pages\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\scopedcss\bundle\Tarean6 Cristopher.styles.css
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\scopedcss\projectbundle\Tarean6 Cristopher.bundle.scp.css
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\dkqqe14yo4-b9sayid5wm.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\1txb5mb4qc-61n19gt1b8.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\n7mg3hliea-xtxxf3hu2r.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\x2a43crcpf-bqjiyaj88i.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\wgb71du5pv-c2jlpeoesf.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\umqeoh6yme-erw9l3u2r3.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\n9w5botuft-aexeepp0ev.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\sbxraukcvx-d7shbmvgxk.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\5w61hhcnj0-ausgxo2sd3.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\r4xcl9fgq8-k8d9w2qqmf.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\7jqr240r67-cosvhxvwiu.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\4pnr4g67kk-ub07r2b239.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\1r6xfdfagk-fvhpjtyr6v.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\m29pqzroma-b7pk76d08c.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\476cykq1lt-fsbi9cje9m.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\wjzxhchzaf-rzd6atqjts.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\1hwwz2yi2u-ee0r1s7dh0.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\p1fh0g6hfk-dxx9fxp4il.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\ipprvarx6n-jd9uben2k1.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\1buguky6za-khv3u5hwcm.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\bs9k18s1bj-r4e9w2rdcm.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\krpcj9fvjb-lcd1t2u6c8.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\clzgufo359-c2oey78nd0.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\f2tq8h2xdj-tdbxkamptv.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\n65u50t71i-j5mq2jizvt.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\jfp67mw739-06098lyss8.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\zx7swydbsa-nvvlpmu67g.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\unxg8ci6tr-s35ty4nyc5.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\m42aabnmfo-pj5nd1wqec.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\wa6ggvgw1x-46ein0sx1k.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\agem3f9uot-v0zj4ognzu.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\7f1ihl97xt-37tfw0ft22.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\0rrmfdeoar-hrwsygsryq.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\gsm42bjb2u-pk9g2wxc8p.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\2khpbpatw0-ft3s53vfgj.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\jlit8w0m58-6cfz1n2cew.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\2tj4k2zos0-6pdc2jztkx.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\izdka54pbn-493y06b0oq.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\x84fbgrrhy-iovd86k7lj.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\6emyd476ws-vr1egmr9el.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\padoxr90ua-kbrnm935zg.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\elam5jc4c8-jj8uyg4cgr.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\n1f2koz8ue-y7v9cxd14o.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\bxmlq88drd-notf2xhcfb.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\98ekufsj4s-h1s4sie4z3.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\nh56wmyl1l-63fj8s7r0e.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\mprnvmb7ar-0j3bgjxly4.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\gh4jvh7l9d-47otxtyo56.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\3uonhfth2f-4v8eqarkd7.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\9vfiden2b8-356vix0kms.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\n2kip45g5x-83jwlth58m.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\h6fylj0ee7-mrlpezrjn3.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\sj5w3poux3-lzl9nlhx6b.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\tmx67mcdin-ag7o75518u.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\z1jnshqnnn-x0q3zqp4vz.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\vrqs8nnbg1-0i3buxo5is.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\rgbszsr5rw-o1o13a6vjx.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\a58awcqxgj-ttgo8qnofa.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\tg528kvwqk-2z0ns9nrw6.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\tox1ehif5c-muycvpuwrr.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\zuqp0wo3rq-87fc7y1x7t.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\s35bgixe59-mlv21k5csn.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\ax1mdcfrb2-8q38uibv33.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\compressed\7bjeebeagz-8q38uibv33.gz
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\Tarean6 Cristopher.dll
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\refint\Tarean6 Cristopher.dll
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\Tarean6 Cristopher.pdb
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\Tarean6 Cristopher.genruntimeconfig.cache
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\ref\Tarean6 Cristopher.dll
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\bin\Debug\net9.0\MySqlConnector.dll
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\bin\Debug\net9.0\Pomelo.EntityFrameworkCore.MySql.dll
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\Tarean6 Cristopher.csproj.AssemblyReference.cache
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\Tarean6 Cristopher.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\crisf\OneDrive\Escritorio\Tarean6 Cristopher\obj\Debug\net9.0\Tarean6 .775DBAB5.Up2Date
